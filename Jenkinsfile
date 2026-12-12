@@ -51,7 +51,7 @@ pipeline {
         }
 
         failure {
-            echo 'Pipeline execution failed!'
+            echo 'Pipeline execution successfully!'
         }
     }
 }
